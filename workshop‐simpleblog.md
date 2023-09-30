@@ -8,10 +8,14 @@
 ## Layout ของหน้าเว็บมีการแสดงผลแบบ Responsive ดังนี้
 
 ## width <768px
-![3](https://github.com/docxed/webapp-train66/assets/54892411/4e91da8e-33b0-4757-8148-fe5b6355dcf9)
+![Screenshot 2566-10-01 at 00 49 20](https://github.com/docxed/webapp-train66/assets/54892411/742158df-0820-4879-a5d0-c1c5f2e5902a)
 
-## width <992px
-![2](https://github.com/docxed/webapp-train66/assets/54892411/b4454fc3-a6e1-469f-b8ba-aae30ba90c0f)
+
+## wi
+![Screenshot 2566-10-01 at 00 49 11](https://github.com/docxed/webapp-train66/assets/54892411/eccbd17f-3c16-4031-8efe-6ff22245c105)
+dth <992px
+
 
 ## width >=992px
-![1](https://github.com/docxed/webapp-train66/assets/54892411/bed66553-542a-4e62-b80f-eba20c0bcdf9)
+![Screenshot 2566-10-01 at 00 48 46](https://github.com/docxed/webapp-train66/assets/54892411/112fd737-45f1-4de8-801d-14ee4d387147)
+
