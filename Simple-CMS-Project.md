@@ -33,7 +33,7 @@
 
 **[Wireframe คลิกที่นี่](https://miro.com/app/board/uXjVP9s1R4A=/?share_link_id=141267397250 "Wireframe")**
 
-[![UI](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/ui.jpg?raw=true "UI")](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/ui.jpg?raw=true "UI")
+[![UI](https://github.com/docxed/webapp-train66/blob/main/projects/cms-project/readme/ui.jpg?raw=true "UI")](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/ui.jpg?raw=true "UI")
 
 ### Database Requirement
 Tables ประกอบด้วย
@@ -42,7 +42,7 @@ Tables ประกอบด้วย
 2. posts
 3. comments
 
-[![database](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/database.png?raw=true "database")](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/database.png?raw=true "database")
+[![database](https://github.com/docxed/webapp-train66/blob/main/projects/cms-project/readme/database.png?raw=true "database")](https://github.com/docxed/webapp-train/blob/main/projects/cms-project/readme/database.png?raw=true "database")
 
 ### Demo
 [Demo Youtube คลิกที่นี่](https://youtu.be/FDKfQJFGm9g "Demo Youtube คลิกที่นี่")
