@@ -4,7 +4,7 @@
 2. post
 <img width="1422" alt="Screenshot 2566-10-07 at 22 16 38" src="https://github.com/docxed/webapp-train66/assets/54892411/17e350b3-1402-4948-9773-61044510916d">
 
-**สามารถดาวน์โหลด UI ไปใช้ได้ผ่าน [ดาวน์โหลดลิงก์นี้](https://github.com/docxed/webapp-train/blob/main/day2/youblogui2.zip) หรือ เขียนขึ้นมาเองก็ได้**
+**สามารถดาวน์โหลด UI ไปใช้ได้ผ่าน [ดาวน์โหลดลิงก์นี้](https://github.com/docxed/webapp-train66/blob/main/day2/youblogui.zip) หรือ เขียนขึ้นมาเองก็ได้**
 
 รายละเอียดฟีเจอร์ดังนี้
 1. ~สมัครสมาชิก~
